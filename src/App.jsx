@@ -4,7 +4,7 @@ import SpeechRecognition, { useSpeechRecognition } from "react-speech-recognitio
 function App() {
   const { transcript, listening, resetTranscript, browserSupportsSpeechRecognition } =
     useSpeechRecognition();
-
+// this is to set languge 
   const [language, setLanguage] = useState("en-US");
 
   if (!browserSupportsSpeechRecognition) {
