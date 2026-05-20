@@ -4,6 +4,7 @@ import SpeechRecognition, { useSpeechRecognition } from "react-speech-recognitio
 function App() {
   const { transcript, listening, resetTranscript, browserSupportsSpeechRecognition } =
     useSpeechRecognition();
+  // language state
   const [language, setLanguage] = useState("en-US");
 
   if (!browserSupportsSpeechRecognition) {
@@ -21,7 +22,7 @@ function App() {
     <div style={{ padding: 20 }}>
       <h2>Speech Recognition</h2>
 
-      
+      // here select the language
       <select value={language} onChange={(e) => setLanguage(e.target.value)}>
         <option value="en-US">English</option>
         <option value="hi-IN">Hindi</option>
